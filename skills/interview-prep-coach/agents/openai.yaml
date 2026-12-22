@@ -1,0 +1,12 @@
+interface:
+  display_name: "Interview Prep Coach"
+  short_description: "Find the habits that repeat across your mock interviews and what to practice next"
+  default_prompt: "Review all my mock interviews from the last month. What keeps going wrong, and what should I practice next?"
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "ttai"
+      description: "Tough Tongue AI public API MCP server"
+      transport: "streamable_http"
+      url: "https://api.toughtongueai.com/api/public/mcp"
