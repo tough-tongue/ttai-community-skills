@@ -19,6 +19,8 @@ any agent that supports the [Agent Skills](https://agentskills.io) format.
 
 | Skill | Use it when you say… | What it does | Needs |
 |---|---|---|---|
+| [interview-loop-research](skills/interview-loop-research) | "Research the interview process at…", "make a study plan for my onsite" | Researches a company's rounds for your role, tags every claim by source, and writes a loop map and a day-by-day practice plan you can save to your Tough Tongue AI notebook. | Web search; ttai MCP to save the plan |
+| [interview-prep-coach](skills/interview-prep-coach) | "Review my mocks", "what keeps going wrong?", "am I ready?" | Reads all your mock interviews together, finds repeating habits with a count, quote, and link for each, keeps a practice log, and builds drills or a harder Level 2 interviewer when you say yes. | ttai MCP |
 | [pm-scenario-builder](skills/pm-scenario-builder) | "Turn this PM case into a scenario", "PM mock interview for…" | Classifies a PM interview case (Design, Strategy, Analytical, Execution, Technical, Behavioral), writes a full reference solution, and creates a candidate-led AI interviewer with a study guide and hire/no-hire rubric. | ttai MCP |
 | [case-interview-builder](skills/case-interview-builder) | "Turn Case 7 into a mock case interview" | Builds an interviewer-led consulting case: a polished exhibit deck (in Gamma, or a .pptx the agent builds), then a scenario that reveals each exhibit on cue, keeps the answer key hidden, and scores the math. | ttai MCP, Google Slides; Gamma MCP optional (else python-pptx) |
 | [system-design-interview-builder](skills/system-design-interview-builder) | "New system design interview for Design a Web Crawler", "turn this transcript into a board interview" | Turns transcripts, articles, or chapters into a 20-minute mock interview where the candidate builds on a live architecture board and the interviewer scribes requirements and capacity math on a shared notepad. | ttai MCP |
@@ -119,6 +121,16 @@ Copy any folder under `skills/` into your agent's skills directory (for
 Claude Code, `~/.claude/skills/`).
 
 ## Try it
+
+```text
+I have a product manager onsite in three weeks. Here's the job description.
+Research the loop and build my practice plan.
+```
+
+```text
+Review all my mock interviews since I started this plan. What keeps going
+wrong, and what should I practice next?
+```
 
 ```text
 Here's a PM case: "Spotify can build only one of two features this quarter:

@@ -1,0 +1,12 @@
+interface:
+  display_name: "Interview Loop Research"
+  short_description: "Research a company's interview loop and turn it into a sourced practice plan"
+  default_prompt: "I have a product manager onsite in three weeks. Research the loop and build my practice plan."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "ttai"
+      description: "Tough Tongue AI public API MCP server"
+      transport: "streamable_http"
+      url: "https://api.toughtongueai.com/api/public/mcp"
